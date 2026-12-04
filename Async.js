@@ -67,7 +67,7 @@ setTimeout(() => {
 let timer = setTimeout(() => {
     //console.log("5 sec baad chalao");
 
-}, 5000);
+}, 4000);
 
 clearTimeout(timer)
 
