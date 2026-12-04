@@ -200,7 +200,7 @@ addTen(0)
 
 // Print:
 // Name:Ritik
-// Age:20
+// Age:10
 // City:Bhopal
 // using a loop.
 // What is this question asking?
